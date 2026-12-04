@@ -6,13 +6,13 @@
 به آدرس زیر برید و فایل ZIP پروژه رو دانلود کنید:
 
 ```bash
-https://github.com/Win-Net/sync_xui_sqlite/archive/refs/heads/main.zip
+https://github.com/WinNet2/sync_xui_sqlite/archive/refs/heads/main.zip
 ```
 
 یا با دستور:
 
 ```bash
-wget https://github.com/Win-Net/sync_xui_sqlite/archive/refs/heads/main.zip
+wget https://github.com/WinNet2/sync_xui_sqlite/archive/refs/heads/main.zip
 ```
 
 ---
