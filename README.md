@@ -32,7 +32,7 @@
 ### ⚡️ دستور نصب سریع :
 
 ```bash
-apt install curl -y && bash <(curl -s https://raw.githubusercontent.com/Win-Net/sync_xui_sqlite/main/install.sh --ipv4)
+apt install curl -y && bash <(curl -s https://raw.githubusercontent.com/WinNet2/sync_xui_sqlite/main/install.sh --ipv4)
 ```
 
 
